@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox - Mis Pasatiempos</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: lightgray;
+            color: black;
+        }
+
+        h1 {
+            text-align: center;
+            color: darkblue;
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            color: red;
+            border-left: 5px solid red;
+            padding-left: 15px;
+            margin-top: 40px;
+            margin-bottom: 20px;
+        }
+
+        .contenedor {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 40px;
+            box-shadow: 0 2px 5px gray;
+        }
+
+        .item {
+            background-color: white;
+            border-radius: 10px;
+            padding: 15px;
+            width: 250px;
+            text-align: center;
+            box-shadow: 0 2px 5px gray;
+            margin: 10px;
+        }
+
+        .item img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .item p {
+            font-size: 14px;
+            color: gray;
+        }
+
+        .ejemplo1 {
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .ejemplo2 {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .ejemplo3 {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .ejemplo3 .item {
+            width: 80%;
+            max-width: 400px;
+        }
+
+        .ejemplo4 {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+
+        .ejemplo5 {
+            display: flex;
+            flex-flow: row wrap;
+            justify-content: space-evenly;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding: 20px;
+            background-color: darkblue;
+            color: white;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Flexbox por Felix Martinez</h1>
+    <p style="text-align: center;">Ejemplos aplicados a mis pasatiempos: Música, Videojuegos y Viajes</p>
+
+    <h2>1. flex-direction: row / justify-content: space-between</h2>
+    <div class="contenedor">
+        <div class="ejemplo1">
+            <div class="item">
+                <h3>🎵 Cartel de Santa</h3>
+                <img src="img/cdslogo.webp" alt="Cartel de Santa">
+                <p>Grupo mexicano de rap. Mis canciones favoritas: "Volar Volar" y "Bombos y tarolas".</p>
+            </div>
+            <div class="item">
+                <h3>🎮 Grand Theft Auto V</h3>
+                <img src="img/gtav.webp" alt="GTA V">
+                <p>Mi juego favorito de mundo abierto. Horas explorando Los Santos.</p>
+            </div>
+            <div class="item">
+                <h3>✈️ Mazatlán, Sinaloa</h3>
+                <img src="img/mazaa.webp" alt="Mazatlán">
+                <p>Hermosa playa con atardeceres increíbles. ¡Mi lugar favorito!</p>
+            </div>
+        </div>
+    </div>
+
+    <h2>2. flex-direction: row / justify-content: center</h2>
+    <div class="contenedor">
+        <div class="ejemplo2">
+            <div class="item">
+                <h3>🎵 Natanael Cano</h3>
+                <img src="img/nataa.webp" alt="Natanael Cano">
+                <p>Corridos tumbados. Canciones: "El Drip", "AMG".</p>
+            </div>
+            <div class="item">
+                <h3>🎮 Minecraft</h3>
+                <img src="img/minecraf.webp" alt="Minecraft">
+                <p>Construcción y supervivencia. Mi juego creativo favorito.</p>
+            </div>
+            <div class="item">
+                <h3>✈️ Cancún</h3>
+                <img src="img/cancunes.webp" alt="Cancún">
+                <p>Próximo destino planeado.</p>
+            </div>
+        </div>
+    </div>
+
+    <h2>3. flex-direction: column / align-items: center</h2>
+    <div class="contenedor">
+        <div class="ejemplo3">
+            <div class="item">
+                <h3>🎵 Anuel AA</h3>
+                <img src="img/dobleaa.webp" alt="Anuel AA">
+                <p>Rapper puertorriqueño. Mis canciones: "Sola".</p>
+            </div>
+            <div class="item">
+                <h3>🎮 Rocket League</h3>
+                <img src="img/rl.webp" alt="Rocket League">
+                <p>Fútbol con autos. Mi rango: Oro:c.</p>
+            </div>
+            <div class="item">
+                <h3>✈️ Ciudad de México</h3>
+                <img src="img/cdmx.webp" alt="CDMX">
+                <p>Solo pasé de escala, me falta conocer.</p>
+            </div>
+        </div>
+    </div>
+
+    <h2>4. flex-wrap: wrap / justify-content: space-around</h2>
+    <div class="contenedor">
+        <div class="ejemplo4">
+            <div class="item">
+                <h3>🎵 Cartel de Santa</h3>
+                <img src="img/cdslogo.webp" alt="Cartel de Santa">
+                <p>Rap mexicano. ¡Los mejores!</p>
+            </div>
+            <div class="item">
+                <h3>🎮 Nintendo Switch</h3>
+                <img src="img/nswitch.webp" alt="Nintendo Switch">
+                <p>Mi consola favorita. Juego Zelda y Mario.</p>
+            </div>
+            <div class="item">
+                <h3>✈️ Tampico</h3>
+                <img src="img/tampico.webp" alt="Tampico">
+                <p>Ciudad con río y playa. Muy bonita.</p>
+            </div>
+            <div class="item">
+                <h3>🎵 Corridos Tumbados</h3>
+                <img src="img/nataa.webp" alt="Los CT">
+                <p>Me gustaron desde su comienzo, algo que era nuevo.</p>
+            </div>
+            <div class="item">
+                <h3>🎮 Xbox Series S</h3>
+                <img src="img/seriess.webp" alt="Xbox">
+                <p>Mi consola principal. Juego GTA V y Rocket League.</p>
+            </div>
+        </div>
+    </div>
+
+    <h2>5. flex-flow (row wrap) / justify-content: space-evenly</h2>
+    <div class="contenedor">
+        <div class="ejemplo5">
+            <div class="item">
+                <h3>🎵 Rap</h3>
+                <img src="img/cdslogo.webp" alt="Rap">
+                <p>Cartel de Santa, Natanael Cano, Anuel AA.</p>
+            </div>
+            <div class="item">
+                <h3>🎮 GTA V</h3>
+                <img src="img/gtav.webp" alt="GTA V">
+                <p>Mundo abierto, misiones, online.</p>
+            </div>
+            <div class="item">
+                <h3>✈️ Islandia</h3>
+                <img src="img/islandia.webp" alt="Islandia">
+                <p>Destino soñado. Auroras boreales.</p>
+            </div>
+            <div class="item">
+                <h3>🎵 Corridos Tumbados</h3>
+                <img src="img/nataa.webp" alt="Corridos">
+                <p>Natanael Cano, Peso Pluma.</p>
+            </div>
+            <div class="item">
+                <h3>🎮 Minecraft</h3>
+                <img src="img/minecraf.webp" alt="Minecraft">
+                <p>Creatividad sin límites.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 - Jose Felix Martinez - Evidencia 2: Propiedades de Flexbox</p>
+        <p>Información basada en mis pasatiempos: Música, Videojuegos y Viajes</p>
+    </footer>
+
+</body>
+</html>
